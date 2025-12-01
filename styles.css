@@ -1,0 +1,28 @@
+:root{
+  --ui-bg: rgba(8,12,20,0.45);
+  --ui-text: #e8eef8;
+  --accent: #7be3ff;
+}
+html,body{height:100%;}
+body{
+  margin:0;
+  font-family: Inter, Roboto, system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial;
+  background:#000;
+  color:var(--ui-text);
+  overflow:hidden;
+}
+canvas{display:block; width:100vw; height:100vh;}
+
+#ui{
+  position:fixed;
+  left:12px;
+  top:12px;
+  background:var(--ui-bg);
+  padding:10px 14px;
+  border-radius:10px;
+  box-shadow:0 6px 30px rgba(0,0,0,0.6);
+  backdrop-filter: blur(6px);
+  color:var(--ui-text);
+}
+#title{font-weight:600; margin-bottom:6px; font-size:14px;}
+#legend{font-size:12px; opacity:0.9;}
